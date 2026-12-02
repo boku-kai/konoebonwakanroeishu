@@ -1,0 +1,31 @@
+{
+ "id": "w093",
+ "repo": "konoebonwakanroeishu",
+ "repository": "https://github.com/boku-kai/konoebonwakanroeishu",
+ "title": "近衛本和漢朗詠集",
+ "writer": "",
+ "script": "仮名・漢字",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Wakansho_gekan.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Wakansho_gekan.jpg",
+   "width": 248,
+   "height": 91,
+   "license": "Public domain",
+   "artist": "attributed to Fujiwara no Yukinar",
+   "credit": "[1]",
+   "description": "Wakanshō, last volume (倭漢抄下巻, wakanshō gekan)",
+   "date": "11th centurydate QS:P,+1050-00-00T00:00:00Z/7"
+  }
+ ],
+ "books": []
+}
