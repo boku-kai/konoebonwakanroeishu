@@ -27,5 +27,31 @@
    "date": "11th centurydate QS:P,+1050-00-00T00:00:00Z/7"
   }
  ],
- "books": []
+ "books": [
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/062.jpg",
+     "thumb": "ndl/1907743/thumbs/062.jpg",
+     "frame": 62,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000062",
+     "width": 3880,
+     "height": 2714,
+     "rect": [
+      540,
+      620,
+      2540,
+      1560
+     ]
+    }
+   ]
+  }
+ ]
 }
